@@ -1,0 +1,25 @@
+{
+  "applications": [
+    {
+      "Name": "7-Zip",
+      "DownloadPageUrl": "https://www.7-zip.org/download.html",
+      "LinkPattern": "7z\\d+-x64\\.exe",
+      "LinkPrefix": "https://www.7-zip.org/",
+      "InstallArgs": "/S"
+    },
+    {
+      "Name": "Notepad++",
+      "DownloadPageUrl": "https://notepad-plus-plus.org/downloads/",
+      "LinkPattern": "npp\\.\\d+\\.\\d+\\.Installer\\.x64\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/S"
+    },
+    {
+      "Name": "VLC",
+      "DownloadPageUrl": "https://www.videolan.org/vlc/download-windows.html",
+      "LinkPattern": "vlc-[\\d\\.]+-win64\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/L=1033 /S"
+    }
+  ]
+}
