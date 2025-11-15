@@ -20,6 +20,41 @@
       "LinkPattern": "vlc-[\\d\\.]+-win64\\.exe",
       "LinkPrefix": "",
       "InstallArgs": "/L=1033 /S"
+    },
+    {
+      "Name": "Audacity",
+      "DownloadPageUrl": "https://www.audacityteam.org/download/windows/",
+      "LinkPattern": "audacity-win-[\\d\\.]+-x64\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/VERYSILENT /NORESTART"
+    },
+    {
+      "Name": "VirtualBox",
+      "DownloadPageUrl": "https://www.virtualbox.org/wiki/Downloads",
+      "LinkPattern": "VirtualBox-[\\d\\.]+-Win\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "--silent --ignore-reboot"
+    },
+    {
+      "Name": "Git",
+      "DownloadPageUrl": "https://git-scm.com/download/win",
+      "LinkPattern": "Git-[\\d\\.]+-64-bit\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/VERYSILENT /NORESTART /NOCANCEL /SP- /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS /COMPONENTS=\"icons,ext\\reg\\shellhere,assoc,assoc_sh\""
+    },
+    {
+      "Name": "Visual Studio Code",
+      "DownloadPageUrl": "https://code.visualstudio.com/Download",
+      "LinkPattern": "VSCodeUserSetup-x64-[\\d\\.]+\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/VERYSILENT /MERGETASKS=!runcode"
+    },
+    {
+      "Name": "FileZilla",
+      "DownloadPageUrl": "https://filezilla-project.org/download.php?type=client",
+      "LinkPattern": "FileZilla_[\\d\\._]+-win64-setup\\.exe",
+      "LinkPrefix": "",
+      "InstallArgs": "/S"
     }
   ]
 }
